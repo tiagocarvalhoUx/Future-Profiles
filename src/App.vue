@@ -14,7 +14,7 @@
             Future Profiles
           </h1>
           <p class="text-white/70 text-xl">
-            Next-generation Professional Cards With Holographic UI/UX
+            Next-Generation Professional Cards With Holographic UI/UX
           </p>
         </div>
         
@@ -53,6 +53,15 @@ const selectedProfile = ref(null)
 
 const profiles = ref([
   {
+    name: "Armless John",
+    role: "Software Developer",
+    company: "GRI Institute",
+    rating: 5.0,
+    totalRatings: 2.4,
+    specialty: "AI & Machine Learning",
+    profileImageNumber: 1
+  },
+  {
     name: "Ana Silva Santos",
     role: "AI Research Director",
     company: "NeuroTech Labs",
@@ -87,6 +96,15 @@ const profiles = ref([
     totalRatings: 2.9,
     specialty: "Immersive Design",
     profileImageNumber: 4
+  },
+  {
+    name: "Pamela Jackson",
+    role: "Web3 Innovator",
+    company: "Google",
+    rating: 4.7,
+    totalRatings: 2.9,
+    specialty: "Backend Development",
+    profileImageNumber: 6
   }
 ])
 

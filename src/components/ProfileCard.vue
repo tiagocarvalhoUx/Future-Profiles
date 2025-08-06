@@ -143,6 +143,7 @@ import Profile2 from "../assets/image/profile-2.png"
 import Profile3 from "../assets/image/profile-3.png"
 import Profile4 from "../assets/image/profile-4.png"
 import Profile5 from "../assets/image/profile-5.png"
+import Profile6 from "../assets/image/profile-6.png"
 
 const props = defineProps({
   name: {
@@ -198,7 +199,8 @@ const profileImages = {
   2: Profile2,
   3: Profile3,
   4: Profile4,
-  5: Profile5
+  5: Profile5,
+  6: Profile6
 }
 
 const getProfileImage = () => {
